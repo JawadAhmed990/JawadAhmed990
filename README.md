@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Jawwad Ahmed
 
-<!--
-**JawadAhmed990/JawadAhmed990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Software Engineering Student | 💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student passionate about technology, programming, and building innovative solutions. I'm currently developing my technical skills and exploring the world of software development.
+
+---
+
+### 🚀 About Me
+
+- 🎓 Studying Bachelor of Software Engineering.
+- 💻 Interested in Software Development.
+- 🌱 Continuously learning new technologies.
+- 🔍 Exploring programming and problem-solving.
+- 🎯 Working towards becoming a professional software developer.
+
+### 🛠️ Skills & Technologies
+
+Currently building my programming and technical skills.
+
+### 📂 My Projects
+
+Coming soon! I'm working on developing projects to showcase my skills and knowledge.
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JawadAhmed990&show_icons=true&theme=tokyonight)
+
+### 🤝 Connect With Me
+
+- GitHub: [@JawadAhmed990](https://github.com/JawadAhmed990)
+
+---
+
+⭐ Thanks for visiting my profile!
