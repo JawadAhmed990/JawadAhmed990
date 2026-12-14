@@ -4,7 +4,7 @@
 
 Welcome to my GitHub profile!
 
-I'm a Software Engineering student passionate about technology, programming, and building innovative solutions. I'm currently developing my technical skills and exploring the world of software development.
+I'm a Software Engineering student passionate about programming, technology, problem-solving, and building innovative software solutions. I'm continuously learning new technologies and improving my development skills.
 
 ---
 
@@ -12,26 +12,41 @@ I'm a Software Engineering student passionate about technology, programming, and
 
 - 🎓 Studying Bachelor of Software Engineering.
 - 💻 Interested in Software Development.
-- 🌱 Continuously learning new technologies.
-- 🔍 Exploring programming and problem-solving.
-- 🎯 Working towards becoming a professional software developer.
+- 🌱 Continuously learning programming and new technologies.
+- 🔍 Interested in problem-solving and software engineering.
+- 🎯 Working towards becoming a professional Software Developer.
+
+---
 
 ### 🛠️ Skills & Technologies
 
-Currently building my programming and technical skills.
+Currently developing my technical skills and exploring different programming technologies.
+
+---
 
 ### 📂 My Projects
 
-Coming soon! I'm working on developing projects to showcase my skills and knowledge.
+I use GitHub to showcase my learning journey, university projects, and software development experiments.
+
+More projects coming soon!
+
+---
 
 ### 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JawadAhmed990&show_icons=true&theme=tokyonight)
 
-### 🤝 Connect With Me
+---
 
-- GitHub: [@JawadAhmed990](https://github.com/JawadAhmed990)
+### 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=JawadAhmed990&theme=tokyonight&no-frame=true&margin-w=10)
 
 ---
 
+### 🤝 Connect With Me
+
+- 💻 GitHub: [@JawadAhmed990](https://github.com/JawadAhmed990)
+
+---
 ⭐ Thanks for visiting my profile!
